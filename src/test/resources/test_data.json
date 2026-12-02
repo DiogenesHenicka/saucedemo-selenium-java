@@ -1,0 +1,14 @@
+{
+  "users": {
+    "valid": { "username": "standard_user", "password": "secret_sauce" }
+  },
+  "customer": { "firstName": "Maria", "lastName": "Silva", "postalCode": "01310-100" },
+  "products": [
+    "Sauce Labs Backpack",
+    "Sauce Labs Bike Light",
+    "Sauce Labs Bolt T-Shirt",
+    "Sauce Labs Fleece Jacket",
+    "Sauce Labs Onesie",
+    "Test.allTheThings() T-Shirt (Red)"
+  ]
+}
